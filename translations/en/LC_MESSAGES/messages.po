@@ -1,1 +1,358 @@
 
+# English translations for BIA LINK Debate.
+msgid ""
+msgstr ""
+"Project-Id-Version: BIA LINK Debate 1.0\n"
+"Language: en\n"
+"Language-Team: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: templates/debate.html:9
+msgid "El debate | BIA LINK"
+msgstr "The Debate | BIA LINK"
+
+#: templates/debate.html:11
+msgid ""
+"¿Tu negocio vende mucho o realmente gana mucho? Una conversación sobre el"
+" futuro de los pequeños negocios."
+msgstr ""
+"Does your business sell a lot, or does it actually make a profit? A conversation "
+"about the future of small businesses."
+
+#: templates/debate.html:670
+msgid "El debate"
+msgstr "The Debate"
+
+#: templates/debate.html:671
+msgid "Calculadora"
+msgstr "Calculator"
+
+#: templates/debate.html:672
+msgid "Participar"
+msgstr "Take Part"
+
+#: templates/debate.html:676 templates/debate.html:894
+msgid "Conocer BIA LINK"
+msgstr "Discover BIA LINK"
+
+#: templates/debate.html:688
+msgid "Una conversación necesaria"
+msgstr "A Necessary Conversation"
+
+#: templates/debate.html:691
+msgid "¿TU NEGOCIO"
+msgstr "DOES YOUR BUSINESS"
+
+#: templates/debate.html:692
+msgid "VENDE MUCHO"
+msgstr "SELL A LOT"
+
+#: templates/debate.html:693
+msgid "O REALMENTE"
+msgstr "OR DOES IT ACTUALLY"
+
+#: templates/debate.html:694
+msgid "GANA MUCHO?"
+msgstr "MAKE A PROFIT?"
+
+#: templates/debate.html:698
+msgid ""
+"Vender todos los días no garantiza tener dinero. ¿Sabes cuánto gana "
+"realmente tu negocio después de pagar sus costos y gastos?"
+msgstr ""
+"Selling every day doesn't guarantee having money. Do you know how much your "
+"business actually earns after paying its costs and expenses?"
+
+#: templates/debate.html:703
+msgid "Entrar al debate"
+msgstr "Join the Debate"
+
+#: templates/debate.html:707
+msgid "Calcular mis ganancias"
+msgstr "Calculate My Profit"
+
+#: templates/debate.html:712
+msgid ""
+"Una iniciativa para abrir una conversación sobre el futuro de los "
+"pequeños negocios."
+msgstr ""
+"An initiative to start a conversation about the future of small businesses."
+
+#: templates/debate.html:717
+msgid "UNA PREGUNTA INCÓMODA"
+msgstr "AN UNCOMFORTABLE QUESTION"
+
+#: templates/debate.html:720
+msgid "Si hoy te preguntaran cuánto ganó realmente tu negocio este mes..."
+msgstr "If someone asked you today how much your business actually earned this month..."
+
+#: templates/debate.html:722
+msgid "¿Tendrías la respuesta?"
+msgstr "Would you have the answer?"
+
+#: templates/debate.html:732
+msgid "Rentabilidad"
+msgstr "Profitability"
+
+#: templates/debate.html:733
+msgid "Administración"
+msgstr "Business Management"
+
+#: templates/debate.html:734
+msgid "Control financiero"
+msgstr "Financial Control"
+
+#: templates/debate.html:735
+msgid "Tecnología empresarial"
+msgstr "Business Technology"
+
+#: templates/debate.html:745
+msgid "EL PUNTO DE PARTIDA"
+msgstr "THE STARTING POINT"
+
+#: templates/debate.html:746
+msgid "Hablemos de lo que realmente importa."
+msgstr "Let's Talk About What Really Matters."
+
+#: templates/debate.html:748
+msgid ""
+"Hay preguntas que todo propietario de un negocio debería hacerse. Y "
+"algunas pueden resultar incómodas."
+msgstr ""
+"There are questions every business owner should ask themselves. Some of them "
+"may be uncomfortable."
+
+#: templates/debate.html:755
+msgid "01 / RENTABILIDAD"
+msgstr "01 / PROFITABILITY"
+
+#: templates/debate.html:756
+msgid "Vender mucho no significa ganar mucho."
+msgstr "Selling a lot doesn't mean making a lot."
+
+#: templates/debate.html:758
+msgid ""
+"Las ventas pueden crecer mientras las ganancias disminuyen. ¿Estás "
+"midiendo ambas cosas?"
+msgstr ""
+"Sales can increase while profits decline. Are you tracking both?"
+
+#: templates/debate.html:763
+msgid "02 / CONTROL"
+msgstr "02 / CONTROL"
+
+#: templates/debate.html:764
+msgid "Tu negocio no debería depender de tu memoria."
+msgstr "Your business shouldn't depend on your memory."
+
+#: templates/debate.html:766
+msgid "¿Puedes consultar tus números sin tener que recordar cada movimiento?"
+msgstr "Can you check your numbers without having to remember every transaction?"
+
+#: templates/debate.html:771
+msgid "03 / CRECIMIENTO"
+msgstr "03 / GROWTH"
+
+#: templates/debate.html:772
+msgid "Crecer sin control puede convertirse en un riesgo."
+msgstr "Growing without control can become a risk."
+
+#: templates/debate.html:774
+msgid ""
+"Más productos, más ventas y más clientes también pueden significar más "
+"gastos."
+msgstr ""
+"More products, more sales, and more customers can also mean higher expenses."
+
+#: templates/debate.html:779
+msgid "04 / TECNOLOGÍA"
+msgstr "04 / TECHNOLOGY"
+
+#: templates/debate.html:780
+msgid "La administración no debería ser un privilegio."
+msgstr "Business management shouldn't be a privilege."
+
+#: templates/debate.html:782
+msgid ""
+"Los pequeños negocios también merecen herramientas para conocer sus "
+"resultados."
+msgstr ""
+"Small businesses deserve tools that help them understand their results too."
+
+#: templates/debate.html:794
+msgid "LA PREGUNTA ES SIMPLE"
+msgstr "THE QUESTION IS SIMPLE"
+
+#: templates/debate.html:796
+msgid "¿ADMINISTRAS TU NEGOCIO O SOLAMENTE"
+msgstr "ARE YOU MANAGING YOUR BUSINESS OR JUST"
+
+#: templates/debate.html:797
+msgid "REGISTRAS LO QUE SUCEDE?"
+msgstr "RECORDING WHAT HAPPENS?"
+
+#: templates/debate.html:808
+msgid "HAZ LA PRUEBA"
+msgstr "TRY IT YOURSELF"
+
+#: templates/debate.html:810
+msgid "¿Cuánto dinero te queda realmente?"
+msgstr "How Much Money Do You Actually Keep?"
+
+#: templates/debate.html:813
+msgid ""
+"Introduce las cifras de tu negocio y descubre cuánto queda después de "
+"descontar los costos y gastos que registres."
+msgstr ""
+"Enter your business figures and find out how much is left after subtracting "
+"the costs and expenses you enter."
+
+#: templates/debate.html:821
+msgid "Registra tus ventas"
+msgstr "Enter Your Sales"
+
+#: templates/debate.html:822
+msgid "El dinero total que ingresó por tus ventas."
+msgstr "The total amount of money received from your sales."
+
+#: templates/debate.html:829
+msgid "Descuenta tus costos"
+msgstr "Subtract Your Costs"
+
+#: templates/debate.html:830
+msgid "Lo que te costó adquirir o producir lo vendido."
+msgstr "What it cost you to purchase or produce the items you sold."
+
+#: templates/debate.html:837
+msgid "Incluye tus gastos"
+msgstr "Include Your Expenses"
+
+#: templates/debate.html:838
+msgid "Renta, servicios y otros gastos del negocio."
+msgstr "Rent, utilities, and other business expenses."
+
+#: templates/debate.html:847
+msgid "Ventas totales (MXN)"
+msgstr "Total Sales (MXN)"
+
+#: templates/debate.html:848
+msgid "Ej. 25000"
+msgstr "E.g. 25000"
+
+#: templates/debate.html:850
+msgid "Costo de productos o servicios (MXN)"
+msgstr "Cost of Products or Services (MXN)"
+
+#: templates/debate.html:851
+msgid "Ej. 12000"
+msgstr "E.g. 12000"
+
+#: templates/debate.html:853
+msgid "Otros gastos (MXN)"
+msgstr "Other Expenses (MXN)"
+
+#: templates/debate.html:854
+msgid "Ej. 5000"
+msgstr "E.g. 5000"
+
+#: templates/debate.html:857
+msgid "Calcular resultado"
+msgstr "Calculate Result"
+
+#: templates/debate.html:861
+msgid "Resultado estimado"
+msgstr "Estimated Result"
+
+#: templates/debate.html:867
+msgid ""
+"Cálculo simplificado: no considera impuestos, deudas, retiros personales "
+"ni otros movimientos no registrados. No representa una utilidad contable "
+"definitiva."
+msgstr ""
+"Simplified calculation: taxes, debts, personal withdrawals, and other "
+"unrecorded transactions are not included. This is not a definitive "
+"accounting profit calculation."
+
+#: templates/debate.html:879
+msgid "EL DEBATE DE LOS 100 NEGOCIOS"
+msgstr "THE 100-BUSINESS DEBATE"
+
+#: templates/debate.html:881
+msgid "Queremos escuchar a quienes están detrás de los negocios."
+msgstr "We want to hear from the people behind the businesses."
+
+#: templates/debate.html:884
+msgid ""
+"¿Cómo registras tus ventas, costos, gastos e inventario? ¿Sabes cuánto "
+"ganas realmente?"
+msgstr ""
+"How do you track your sales, costs, expenses, and inventory? Do you know "
+"how much you actually earn?"
+
+#: templates/debate.html:888
+msgid ""
+"Queremos conocer experiencias reales y abrir una conversación sobre la "
+"administración de los pequeños negocios."
+msgstr ""
+"We want to hear real experiences and start a conversation about managing "
+"small businesses."
+
+#: templates/debate.html:898
+msgid ""
+"Esta iniciativa busca escuchar experiencias, no juzgar la manera en que "
+"cada negocio trabaja."
+msgstr ""
+"This initiative is about listening to real experiences, not judging how "
+"each business operates."
+
+#: templates/debate.html:909
+msgid "EL FUTURO DE LOS NEGOCIOS"
+msgstr "THE FUTURE OF BUSINESS"
+
+#: templates/debate.html:911
+msgid "No basta con vender. Hay que saber qué está pasando."
+msgstr "Selling isn't enough. You need to know what's really going on."
+
+#: templates/debate.html:914
+msgid ""
+"BIA LINK busca ayudar a los negocios a organizar su información y "
+"comprender mejor sus números."
+msgstr ""
+"BIA LINK aims to help businesses organize their information and better "
+"understand their numbers."
+
+#: templates/debate.html:920
+msgid "Descubre BIA LINK"
+msgstr "Explore BIA LINK"
+
+#: templates/debate.html:930
+msgid "Una conversación sobre el futuro de los pequeños negocios."
+msgstr "A conversation about the future of small businesses."
+
+#: templates/debate.html:931
+msgid "Todos los derechos reservados."
+msgstr "All rights reserved."
+
+#: templates/debate.html:936
+msgid "Completa los tres campos con cantidades válidas."
+msgstr "Fill in all three fields with valid amounts."
+
+#: templates/debate.html:937
+msgid "No registraste ventas. Revisa los datos introducidos."
+msgstr "You haven't entered any sales. Please check the information provided."
+
+#: templates/debate.html:938
+msgid "El resultado es positivo según las cantidades registradas."
+msgstr "Your result is positive based on the amounts entered."
+
+#: templates/debate.html:939
+msgid "Tus ingresos y costos registrados están equilibrados."
+msgstr "Your recorded revenue and costs are balanced."
+
+#: templates/debate.html:940
+msgid "Tus costos y gastos superan las ventas registradas."
+msgstr "Your costs and expenses exceed your recorded sales."
+
