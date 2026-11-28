@@ -943,10 +943,7 @@ const mensajes = {
 };
 
 const locale = {{ get_locale()|tojson }};
-
-/* Configuración inicial de moneda por mercado.
-   Se ajustará cuando agreguemos selección de país. */
-const moneda = locale === "en" ? "USD" : "MXN";
+const moneda = {{ get_currency()|tojson }};
 
 const boton = document.getElementById("calcular");
 
