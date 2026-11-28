@@ -30,9 +30,17 @@ def idioma_actual():
     return str(idioma) if idioma else "es"
 
 
+
 def moneda_actual():
-    # Busca una región en las preferencias de idioma del navegador.
-    for idioma in request.accept_languages:
+    MONEDAS_POR_REGION = {
+        "MX": "MXN",
+        "US": "USD",
+        "GB": "GBP",
+        "CA": "CAD",
+        "AU": "AUD",
+    }
+
+    for idioma, calidad in request.accept_languages:
         partes = idioma.replace("_", "-").split("-")
 
         for parte in partes[1:]:
@@ -41,7 +49,6 @@ def moneda_actual():
             if region in MONEDAS_POR_REGION:
                 return MONEDAS_POR_REGION[region]
 
-    # Si no hay región reconocible, usamos México.
     return "MXN"
 
 
