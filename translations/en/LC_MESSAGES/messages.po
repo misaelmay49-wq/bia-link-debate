@@ -1,14 +1,18 @@
-
 # English translations for BIA LINK Debate.
 msgid ""
 msgstr ""
 "Project-Id-Version: BIA LINK Debate 1.0\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-28 20:31+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
 "Language-Team: en\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: templates/debate.html:9
 msgid "El debate | BIA LINK"
@@ -19,8 +23,8 @@ msgid ""
 "¿Tu negocio vende mucho o realmente gana mucho? Una conversación sobre el"
 " futuro de los pequeños negocios."
 msgstr ""
-"Does your business sell a lot, or does it actually make a profit? A conversation "
-"about the future of small businesses."
+"Does your business sell a lot, or does it actually make a profit? A "
+"conversation about the future of small businesses."
 
 #: templates/debate.html:670
 msgid "El debate"
@@ -63,8 +67,8 @@ msgid ""
 "Vender todos los días no garantiza tener dinero. ¿Sabes cuánto gana "
 "realmente tu negocio después de pagar sus costos y gastos?"
 msgstr ""
-"Selling every day doesn't guarantee having money. Do you know how much your "
-"business actually earns after paying its costs and expenses?"
+"Selling every day doesn't guarantee having money. Do you know how much "
+"your business actually earns after paying its costs and expenses?"
 
 #: templates/debate.html:703
 msgid "Entrar al debate"
@@ -79,7 +83,8 @@ msgid ""
 "Una iniciativa para abrir una conversación sobre el futuro de los "
 "pequeños negocios."
 msgstr ""
-"An initiative to start a conversation about the future of small businesses."
+"An initiative to start a conversation about the future of small "
+"businesses."
 
 #: templates/debate.html:717
 msgid "UNA PREGUNTA INCÓMODA"
@@ -87,7 +92,9 @@ msgstr "AN UNCOMFORTABLE QUESTION"
 
 #: templates/debate.html:720
 msgid "Si hoy te preguntaran cuánto ganó realmente tu negocio este mes..."
-msgstr "If someone asked you today how much your business actually earned this month..."
+msgstr ""
+"If someone asked you today how much your business actually earned this "
+"month..."
 
 #: templates/debate.html:722
 msgid "¿Tendrías la respuesta?"
@@ -122,8 +129,8 @@ msgid ""
 "Hay preguntas que todo propietario de un negocio debería hacerse. Y "
 "algunas pueden resultar incómodas."
 msgstr ""
-"There are questions every business owner should ask themselves. Some of them "
-"may be uncomfortable."
+"There are questions every business owner should ask themselves. Some of "
+"them may be uncomfortable."
 
 #: templates/debate.html:755
 msgid "01 / RENTABILIDAD"
@@ -137,8 +144,7 @@ msgstr "Selling a lot doesn't mean making a lot."
 msgid ""
 "Las ventas pueden crecer mientras las ganancias disminuyen. ¿Estás "
 "midiendo ambas cosas?"
-msgstr ""
-"Sales can increase while profits decline. Are you tracking both?"
+msgstr "Sales can increase while profits decline. Are you tracking both?"
 
 #: templates/debate.html:763
 msgid "02 / CONTROL"
@@ -165,7 +171,8 @@ msgid ""
 "Más productos, más ventas y más clientes también pueden significar más "
 "gastos."
 msgstr ""
-"More products, more sales, and more customers can also mean higher expenses."
+"More products, more sales, and more customers can also mean higher "
+"expenses."
 
 #: templates/debate.html:779
 msgid "04 / TECNOLOGÍA"
@@ -180,7 +187,8 @@ msgid ""
 "Los pequeños negocios también merecen herramientas para conocer sus "
 "resultados."
 msgstr ""
-"Small businesses deserve tools that help them understand their results too."
+"Small businesses deserve tools that help them understand their results "
+"too."
 
 #: templates/debate.html:794
 msgid "LA PREGUNTA ES SIMPLE"
@@ -207,8 +215,8 @@ msgid ""
 "Introduce las cifras de tu negocio y descubre cuánto queda después de "
 "descontar los costos y gastos que registres."
 msgstr ""
-"Enter your business figures and find out how much is left after subtracting "
-"the costs and expenses you enter."
+"Enter your business figures and find out how much is left after "
+"subtracting the costs and expenses you enter."
 
 #: templates/debate.html:821
 msgid "Registra tus ventas"
